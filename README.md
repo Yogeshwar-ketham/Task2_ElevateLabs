@@ -30,5 +30,3 @@ Before visualization, the raw dataset required manual preprocessing in Excel:
 ## 📉 Final Dashboard
 The dashboard combines these views to allow management to drill down into specific regions and see which retailers are driving the most profit.
 
-![Dashboard Screenshot](Adidas_Dashboard.png)
-*(Note: Ensure the file name matches your uploaded screenshot)*
